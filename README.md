@@ -10,6 +10,12 @@ It was developed on the 7,202 public comments collected during Pittsburgh Region
 
 ![Planner Summary](images/planner_summary.png)
 
+### Video: Comment Compass in 90 seconds
+
+[![One comment split into separate requests, from the explainer video](video/explainer_preview.gif)](video/comment_compass_explainer.mp4)
+
+**[Watch the narrated explainer (MP4, 1 min 30 s)](video/comment_compass_explainer.mp4)**: one comment split into requests, the four pipeline stages, the full-scale results, a tour of the planner dashboard and the agreement with hand coding. It uses an invented example comment and sample-data screens only; the narration is AI-generated (Kokoro text-to-speech).
+
 ---
 
 ## What it extracts
